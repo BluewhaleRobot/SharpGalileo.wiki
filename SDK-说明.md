@@ -33,7 +33,19 @@ Action<GALILEO_RETURN_CODE, String> onDisconnect 连接断开回调函数。当�
 ```c#
 public GALILEO_RETURN_CODE ConnectIOT(string targetID, int timeout, string password, Action<GALILEO_RETURN_CODE, String> onConnect = null, Action<GALILEO_RETURN_CODE, String> onDisconnect = null)
 ```
-通过物联网连接机器人 输入 string targetID 目标机器人ID，可以通过在机器人上执行bwgetid获取。 int timeout 超时时间 string password 目标机器人的密码，默认密码为xiaoqiang. Action<GALILEO_RETURN_CODE, String> onConnect 连接回调函数，当此值不为null时，程序会在机器人连接成功时调用此回调函数。 Action<GALILEO_RETURN_CODE, String> onDisconnect 掉线回调函数，当此值不为null时，程序会在机器人掉线时调用此函数。
+通过物联网连接机器人 
+
+输入 string targetID 
+
+目标机器人ID，可以通过在机器人上执行bwgetid获取。 
+
+int timeout 超时时间 
+
+string password 目标机器人的密码，默认密码为xiaoqiang. 
+
+Action<GALILEO_RETURN_CODE, String> onConnect 连接回调函数，当此值不为null时，程序会在机器人连接成功时调用此回调函数。 
+
+Action<GALILEO_RETURN_CODE, String> onDisconnect 掉线回调函数，当此值不为null时，程序会在机器人掉线时调用此函数。
 
 ### 获取局域网在线机器人
 
